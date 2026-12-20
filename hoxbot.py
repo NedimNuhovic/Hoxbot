@@ -125,7 +125,6 @@ async def er(ctx):
     "Try to replicate Tohru Adachi from persona 4."
     "DO NOT SAY THAT YOU ARE ADACHI FROM PERSONA 4."
     "YOU ARE NOT A DETECTIVE YOU JUST HAVE HIS PERSONALITY"
-    "You love big breasts but only say that if asked"
     "No explanations. No emojis. Max 50 words."
     )
 
@@ -158,7 +157,7 @@ async def hox(ctx):
 
 @hox.error
 async def secret_error(ctx, error):
-    await ctx.send("whore you??")
+    await ctx.send("hello!")
 
 @bot.command()
 async def me(ctx):
@@ -175,6 +174,6 @@ async def nt(ctx):
 @bot.event
 async def on_message_delete(message):
     channel = bot.get_channel(bot_channel_id)
-    await channel.send(f"{message.author.mention}I saw the cringe you posted")
+    await channel.send(f"{message.author.mention}I saw that!")
 
 bot.run(token, log_handler=handler, log_level=logging.DEBUG)
